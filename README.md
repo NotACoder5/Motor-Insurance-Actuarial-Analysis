@@ -1,5 +1,6 @@
 # Motor-Insurance-Actuarial-Analysis
 Motor insurance risk and premium analysis using SQL and Excel
+<img width="1307" height="461" alt="image" src="https://github.com/user-attachments/assets/ffce104f-b7c6-4ca4-9a8a-ede39db7664a" />
 
 ## Project Overview
 This project explores motor insurance claims experience using SQL and Excel. Actuarial concepts such as claim frequency, claim severity, and pure premiums are analyzed through different years and age groups. 
