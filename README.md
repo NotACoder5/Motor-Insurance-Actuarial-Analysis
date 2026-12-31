@@ -16,6 +16,7 @@ Analyzed Sample: 5000 randomly selected observations
 | 2022 | 0.2973 | €290.39 |
 | 2023 | 0.3019 | €220.94 |
 | 2024 | 0.3030 | €288.78 |
+
 The claim frequency increased from 0.2973 in 2022 to 0.3030 in 2024, which shows a steady increase of approximately 1.9%. The pure premium decreased by approximately 23.9% from 2022 to 2023, and then increased by approximately 30.7% in 2024, showing variation in claim severity.
 
 ### Age Group Analysis
@@ -24,6 +25,7 @@ The claim frequency increased from 0.2973 in 2022 to 0.3030 in 2024, which shows
 | 25–39 | €267.42 |
 | 40–59 | €274.29 |
 | 60+ | €248.53 |
+
 Age group 40-59 had an average pure premium of 274.29 per exposure, although these results do not establish that age independently causes higher insurance risk.
 
 ## Limitations 
